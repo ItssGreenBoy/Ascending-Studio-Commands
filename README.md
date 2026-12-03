@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/ascending-cosmic-banner.png" width="100%" alt="Ascending Studio Cosmic Banner">
+<img src="Ascending Studio-banner.png" width="100%" alt="Ascending Studio Cosmic Banner">
 
 ### PRIVATE DISCORD BOT DOCUMENTATION
 
@@ -46,6 +46,6 @@ Have questions or feedback?
 
 **ASCENDING STUDIO**
 
-*Built to reach higher.*
+*More Than a Studio, A Community.*
 
 </div>
