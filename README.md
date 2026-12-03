@@ -1,26 +1,25 @@
-# Ascending Studio Commands
 
 <div align="center">
 
-### DISCORD BOT DOCUMENTATION
+<img src="assets/ascending-cosmic-banner.png" width="100%" alt="Ascending Studio Cosmic Banner">
 
-*A private multipurpose bot developed for Ascending Studio.*
+### PRIVATE DISCORD BOT DOCUMENTATION
 
-![Private](https://img.shields.io/badge/VISIBILITY-PRIVATE-244b35?style=flat-square)
-![Discord](https://img.shields.io/badge/PLATFORM-DISCORD-244b35?style=flat-square)
-![Prefix](https://img.shields.io/badge/PREFIX-/-244b35?style=flat-square)
+![Private](https://img.shields.io/badge/VISIBILITY-PRIVATE-8B5CF6?style=flat-square)
+![Discord](https://img.shields.io/badge/PLATFORM-DISCORD-5865F2?style=flat-square)
+![Prefix](https://img.shields.io/badge/PREFIX-%2F-6478FF?style=flat-square)
 
 </div>
 
 ---
 
-## Overview
+## ✦ Overview
 
-Welcome to the official documentation for Ascending Studio Commands.
+Welcome to the official documentation for **Ascending Studio Commands**.
 
 This repository contains information about the commands and functionality of our private Discord bot.
 
-## General Information
+## ◈ General Information
 
 | Property | Details |
 |:--|:--|
@@ -29,17 +28,17 @@ This repository contains information about the commands and functionality of our
 | Prefix | `/` |
 | Status | Private |
 
-## Commands
+## Available Commands
 
 | Command | Description |
 |:--|:--|
-| `/help` | Displays available commands and bot information. |
+| `/help` | Displays all available commands and bot information. |
 
-## Community
+## ✧ Community
 
 Have questions or feedback?
 
-[Join our Discord server](https://discord.gg/NYXzVmSZKV)
+[**Join our Discord server →**](https://discord.gg/NYXzVmSZKV)
 
 ---
 
@@ -47,6 +46,6 @@ Have questions or feedback?
 
 **ASCENDING STUDIO**
 
-*More Than a Studio, A Community.*
+*Built to reach higher.*
 
 </div>
